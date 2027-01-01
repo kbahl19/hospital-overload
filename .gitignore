@@ -1,0 +1,9 @@
+# data is downloaded and rebuilt by the scripts
+data/raw/*
+!data/raw/README.md
+data/processed/
+
+__pycache__/
+*.pyc
+.venv/
+.env

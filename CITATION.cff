@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Hospital Overload: forecasts of patient counts and overcrowding for US hospitals"
+type: software
+authors:
+  - family-names: "Bahl"
+    given-names: "Karan"

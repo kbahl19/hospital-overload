@@ -1,0 +1,6 @@
+method,1_weeks_ahead,2_weeks_ahead,4_weeks_ahead,average,interval_score
+This model,7.5681,7.8987,8.386,7.9509,0.0636
+Google TimesFM 2.5,7.8513,8.1521,8.7864,8.2633,0.0653
+Amazon Chronos-2,8.1666,8.535,9.2837,8.6617,0.0678
+"Average of now, 8 weeks and 26 weeks",8.2742,8.582,9.2482,8.7014,
+No change,9.0879,9.3456,10.1894,9.5409,
